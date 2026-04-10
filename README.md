@@ -1,8 +1,7 @@
 KrishiMitra — AI-Powered Agricultural Assistant
-
 KrishiMitra is a modern, full-stack agricultural intelligence platform built with Next.js, designed to empower farmers with real-time insights, AI-driven recommendations, and data-backed decision-making tools.
-
 It integrates AI, satellite data, and market intelligence into a single unified system to enhance productivity, sustainability, and profitability in agriculture.
+
 
 # Krishimitra
 A comprehensive agricultural assistant application built with Next.js, designed to help farmers with crop management, disease detection, government schemes, market prices, and AI-powered advice.
